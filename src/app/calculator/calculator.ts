@@ -15,6 +15,10 @@ import { MatFormFieldModule } from '@angular/material/form-field';
   styleUrl: './calculator.scss',
 })
 export class Calculator implements OnInit {
+  constructor() {
+    this.calculateCostFields();
+  }
+
   ngOnInit(): void {
     this.peptideCostDoseForm.valueChanges.subscribe(() =>
       this.calculateCostFields(),

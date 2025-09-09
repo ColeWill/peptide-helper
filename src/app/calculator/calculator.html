@@ -104,6 +104,30 @@
       />
     </mat-form-field>
     <mat-form-field class="grid grid-cols-2 items-center">
+      <mat-label for="cost_per_week" class="text-left">{{
+        Section2Labels.cost_per_week
+      }}</mat-label>
+      <input
+        class="border rounded justify-self-end"
+        id="cost_per_week"
+        type="number"
+        formControlName="cost_per_week"
+        matInput
+      />
+    </mat-form-field>
+    <mat-form-field class="grid grid-cols-2 items-center">
+      <mat-label for="cost_per_1_mg" class="text-left">{{
+        Section2Labels.cost_per_1_mg
+      }}</mat-label>
+      <input
+        class="border rounded justify-self-end"
+        id="cost_per_1_mg"
+        type="number"
+        formControlName="cost_per_1_mg"
+        matInput
+      />
+    </mat-form-field>
+    <mat-form-field class="grid grid-cols-2 items-center">
       <mat-label for="total_weeks_supplied" class="text-left">{{
         Section2Labels.total_weeks_supplied
       }}</mat-label>
@@ -148,30 +172,6 @@
         id="totalMg"
         type="number"
         formControlName="total_mg"
-        matInput
-      />
-    </mat-form-field>
-    <mat-form-field class="grid grid-cols-2 items-center">
-      <mat-label for="cost_per_week" class="text-left">{{
-        Section2Labels.cost_per_week
-      }}</mat-label>
-      <input
-        class="border rounded justify-self-end"
-        id="cost_per_week"
-        type="number"
-        formControlName="cost_per_week"
-        matInput
-      />
-    </mat-form-field>
-    <mat-form-field class="grid grid-cols-2 items-center">
-      <mat-label for="cost_per_1_mg" class="text-left">{{
-        Section2Labels.cost_per_1_mg
-      }}</mat-label>
-      <input
-        class="border rounded justify-self-end"
-        id="cost_per_1_mg"
-        type="number"
-        formControlName="cost_per_1_mg"
         matInput
       />
     </mat-form-field>
