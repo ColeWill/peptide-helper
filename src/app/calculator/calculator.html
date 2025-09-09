@@ -1,5 +1,4 @@
 <div>
-  <h1>Calculator Component Loaded</h1>
   <form
     [formGroup]="peptideCostDoseForm"
     class="grid grid-cols-1 gap-4 p-4 border w-1/3"
@@ -9,7 +8,7 @@
         Section1Labels.name_of_peptide
       }}</mat-label>
       <input
-        class="border rounded justify-self-end"
+        class="rounded justify-self-end"
         id="name"
         type="text"
         formControlName="name"
@@ -77,6 +76,7 @@
         matInput
       />
     </mat-form-field>
+    <div class="mt-4 mb-4"></div>
     <mat-form-field class="grid grid-cols-2 items-center">
       <mat-label for="totalCost" class="text-left">{{
         Section1Labels.total_cost
@@ -116,7 +116,7 @@
       />
     </mat-form-field>
     <mat-form-field class="grid grid-cols-2 items-center">
-      <mat-label for="total_months_supplied" class="text-left">{{
+      <mat-label for="total_weeks_supplied" class="text-left">{{
         Section2Labels.total_months_supplied
       }}</mat-label>
       <input
