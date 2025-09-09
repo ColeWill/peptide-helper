@@ -4,40 +4,43 @@
     [formGroup]="peptideCostDoseForm"
     class="grid grid-cols-1 gap-4 p-4 border w-1/3"
   >
-    <div class="grid grid-cols-2 items-center">
-      <label for="name" class="text-left">{{
+    <mat-form-field class="grid grid-cols-2 items-center">
+      <mat-label for="name" class="text-left">{{
         Section1Labels.name_of_peptide
-      }}</label>
+      }}</mat-label>
       <input
         class="border rounded justify-self-end"
         id="name"
         type="text"
         formControlName="name"
+        matInput
       />
-    </div>
+    </mat-form-field>
 
-    <div class="grid grid-cols-2 items-center">
-      <label for="mg_per_vial" class="text-left">{{
+    <mat-form-field class="grid grid-cols-2 items-center">
+      <mat-label for="mg_per_vial" class="text-left">{{
         Section1Labels.mg_per_vial
-      }}</label>
+      }}</mat-label>
       <input
         class="border rounded justify-self-end"
         id="mg_per_vial"
         type="number"
         formControlName="mg_per_vial"
+        matInput
       />
-    </div>
-    <div class="grid grid-cols-2 items-center">
-      <label for="numberVials" class="text-left">{{
+    </mat-form-field>
+    <mat-form-field class="grid grid-cols-2 items-center">
+      <mat-label for="numberVials" class="text-left">{{
         Section1Labels.number_vials
-      }}</label>
+      }}</mat-label>
       <input
         class="border rounded justify-self-end"
         id="numberVials"
         type="number"
         formControlName="number_vials"
+        matInput
       />
-    </div>
+    </mat-form-field>
     <div class="grid grid-cols-2 items-center">
       <label for="cost" class="text-left">{{ Section1Labels.cost }}</label>
       <input
