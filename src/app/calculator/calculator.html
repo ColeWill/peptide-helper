@@ -1,6 +1,6 @@
 <mat-card
   appearance="outlined"
-  class="rounded-lg w-2/3 m-4 bg-100-bl shadow-2xl text-center"
+  class="rounded-2xl w-2/3 m-4 bg-gradient-to-br from-blue-50 to-indigo-100 shadow-xl drop-shadow-xl text-center"
 >
   <form
     [formGroup]="peptideCostDoseForm"
@@ -10,7 +10,13 @@
     <div class="space-y-4">
       <mat-form-field>
         <mat-label>{{ Section1Labels.name_of_peptide }}</mat-label>
-        <input id="name" type="text" formControlName="name" matInput />
+        <input
+          class="bg-white"
+          id="name"
+          type="text"
+          formControlName="name"
+          matInput
+        />
       </mat-form-field>
 
       <mat-form-field>
@@ -47,10 +53,6 @@
           matInput
         />
       </mat-form-field>
-    </div>
-
-    <!-- Right Column -->
-    <div class="space-y-4">
       <mat-form-field>
         <mat-label>{{ Section1Labels.extra_costs_from_vendor }}</mat-label>
         <input
@@ -60,7 +62,10 @@
           matInput
         />
       </mat-form-field>
+    </div>
 
+    <!-- Right Column -->
+    <div class="space-y-4">
       <mat-form-field>
         <mat-label>{{ Section1Labels.total_cost }}</mat-label>
         <input

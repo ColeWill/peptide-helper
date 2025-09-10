@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { SpacerComponent } from './spacer/spacer';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, SpacerComponent],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
