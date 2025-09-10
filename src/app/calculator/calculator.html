@@ -1,6 +1,6 @@
 <mat-card
   appearance="outlined"
-  class="rounded-2xl w-2/3 m-4 bg-gradient-to-br from-blue-50 to-indigo-100 shadow-xl drop-shadow-xl text-center"
+  class="rounded-2xl w-1/2 m-4 bg-gradient-to-br from-blue-50 to-indigo-100 shadow-xl drop-shadow-xl text-center"
 >
   <form
     [formGroup]="peptideCostDoseForm"
@@ -66,73 +66,57 @@
 
     <!-- Right Column -->
     <div class="space-y-4">
-      <mat-form-field>
-        <mat-label>{{ Section1Labels.total_cost }}</mat-label>
-        <input
-          id="totalCost"
-          type="number"
-          formControlName="total_cost"
-          matInput
-        />
-      </mat-form-field>
+      <mat-list class="text-left">
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section1Labels.total_cost }}:</p>
+            <p>{{ rawFormValues?.total_cost }}</p>
+          </div>
+        </mat-list-item>
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.total_months_supplied }}:</p>
+            <p>{{ rawFormValues?.total_months_supplied }}</p>
+          </div>
+        </mat-list-item>
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.cost_per_month }}:</p>
+            <p>{{ rawFormValues?.cost_per_month | currency }}</p>
+          </div>
+        </mat-list-item>
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.total_weeks_supplied }}:</p>
+            <p>{{ rawFormValues?.total_weeks_supplied }}</p>
+          </div>
+        </mat-list-item>
 
-      <!-- Section 2 -->
-      <mat-form-field>
-        <mat-label>{{ Section2Labels.cost_per_month }}</mat-label>
-        <input
-          id="costPerMonth"
-          type="number"
-          formControlName="cost_per_month"
-          matInput
-        />
-      </mat-form-field>
-
-      <mat-form-field>
-        <mat-label>{{ Section2Labels.cost_per_week }}</mat-label>
-        <input
-          id="cost_per_week"
-          type="number"
-          formControlName="cost_per_week"
-          matInput
-        />
-      </mat-form-field>
-
-      <mat-form-field>
-        <mat-label>{{ Section2Labels.cost_per_1_mg }}</mat-label>
-        <input
-          id="cost_per_1_mg"
-          type="number"
-          formControlName="cost_per_1_mg"
-          matInput
-        />
-      </mat-form-field>
-
-      <mat-form-field>
-        <mat-label>{{ Section2Labels.total_weeks_supplied }}</mat-label>
-        <input
-          id="total_weeks_supplied"
-          type="number"
-          formControlName="total_weeks_supplied"
-          matInput
-        />
-      </mat-form-field>
-
-      <mat-form-field>
-        <mat-label>{{ Section2Labels.total_months_supplied }}</mat-label>
-        <input
-          id="total_months_supplied"
-          type="number"
-          formControlName="total_months_supplied"
-          matInput
-        />
-      </mat-form-field>
-
-      <mat-form-field>
-        <mat-label>{{ Section2Labels.total_mg }}</mat-label>
-        <input id="totalMg" type="number" formControlName="total_mg" matInput />
-      </mat-form-field>
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.total_mg }}:</p>
+            <p>{{ rawFormValues?.total_mg }}</p>
+          </div>
+        </mat-list-item>
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.cost_per_week }}:</p>
+            <p>{{ rawFormValues?.cost_per_week | currency }}</p>
+          </div>
+        </mat-list-item>
+        <mat-list-item class="">
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.cost_per_1_mg }}:</p>
+            <p>{{ rawFormValues?.cost_per_1_mg | currency }}</p>
+          </div>
+        </mat-list-item>
+        <mat-list-item>
+          <div class="flex flex-row justify-between">
+            <p class="font-bold">{{ Section2Labels.date_of_resupply }}:</p>
+            <p>{{ calculateFutureDate | date }}</p>
+          </div>
+        </mat-list-item>
+      </mat-list>
     </div>
-
-    <!-- Section 3 -->
   </form>
 </mat-card>
